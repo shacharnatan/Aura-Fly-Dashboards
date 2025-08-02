@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://public.tableau.com; script-src 'self' https://public.tableau.com 'unsafe-inline'; frame-src 'self' https://public.tableau.com; connect-src 'self' https://public.tableau.com; style-src 'self' 'unsafe-inline';">
+    <title>Aura Fly - דשבורד הנהלה</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #2a5298, #1e3c72);
+            color: #fff;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+        header {
+            background: linear-gradient(to right, #3b8cff, #00ddeb);
+            padding: 3rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        h1 {
+            margin: 0;
+            font-size: 3rem;
+            font-weight: 700;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            background: linear-gradient(45deg, #ffffff, #e0e0e0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .container {
+            max-width: 1300px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+        .section {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+        }
+        .section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, #3b8cff, #ff6f91);
+        }
+        h2 {
+            color: #5a7bf8;
+            margin-top: 0;
+            font-size: 2rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .tableau-embed {
+            margin: 2rem 0;
+            border: 4px solid #b26ef7;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 100%;
+            height: 850px;
+        }
+        .tableauPlaceholder {
+            width: 100%;
+            height: 100%;
+        }
+        .back-button {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 20px;
+            color: #fff;
+            background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+        .back-button:hover {
+            transform: scale(1.1);
+        }
+        .error-message {
+            color: #ff6b6b;
+            font-size: 1.2em;
+            text-align: center;
+            margin: 20px 0;
+            display: none;
+        }
+        .decorative-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.05;
+            z-index: -1;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M0 100c50 0 50 50 100 50s50-50 100-50 50 50 100 50v50H0z" fill="%235a7bf8"/></svg>') repeat;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .section { padding: 2rem; }
+            .tableau-embed { height: 650px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="decorative-bg"></div>
+    <header>
+        <h1>דשבורד למחלקת ההנהלה 📊</h1>
+        <p>תובנות אסטרטגיות להחלטות מושכלות! 🚀</p>
+    </header>
+    <div class="container">
+        <a href="index.html" class="back-button">חזרה לדף הראשי 🏠</a>
+        <div class="section">
+            <h2>סקירה כללית 📊</h2>
+            <div class="error-message" id="errorMessage">שגיאה בטעינת הדשבורד. אנא בדקו את החיבור או הגדרות Tableau Public.</div>
+            <div class="tableau-embed">
+                <div class='tableauPlaceholder' id='vizManagement'>
+                    <noscript>
+                        <a href='#'><img alt='Management Dashboard' src='https://public.tableau.com/static/images/_1/_17541651706870/sheet7/1_rss.png' style='border: none' /></a>
+                    </noscript>
+                    <object class='tableauViz' style='display:none;'>
+                        <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                        <param name='embed_code_version' value='3' />
+                        <param name='site_root' value='' />
+                        <param name='name' value='_17541651706870/sheet7' />
+                        <param name='tabs' value='no' />
+                        <param name='toolbar' value='no' />
+                        <param name='static_image' value='https://public.tableau.com/static/images/_1/_17541651706870/sheet7/1.png' />
+                        <param name='animate_transition' value='yes' />
+                        <param name='display_static_image' value='yes' />
+                        <param name='display_spinner' value='yes' />
+                        <param name='display_overlay' value='yes' />
+                        <param name='display_count' value='no' />
+                        <param name='language' value='en-US' />
+                    </object>
+                </div>
+                <script type='text/javascript'>
+                    var divElement = document.getElementById('vizManagement');
+                    var vizElement = divElement.getElementsByTagName('object')[0];
+                    vizElement.style.width = '100%';
+                    vizElement.style.height = '100%';
+                    var scriptElement = document.createElement('script');
+                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                    scriptElement.onload = () => console.log('סקריפט viz_v1.js נטען בהצלחה');
+                    scriptElement.onerror = () => {
+                        console.error('שגיאה בטעינת viz_v1.js');
+                        document.getElementById('errorMessage').style.display = 'block';
+                    };
+                    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+                </script>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
